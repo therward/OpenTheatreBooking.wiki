@@ -1,0 +1,3 @@
+After the initial development, the Alpha release of the Open Theatre Booking System project is out now! Although this is just in its early stages its a very powerful tool for theatres that are independent or non-profit to be able to save money when developing the system. Soon this will be a fully completed system that will allow people an easy way of setting it up on their own websites. 
+
+A big goal i have for this project is to create an easy to follow video guide / pdf to help people set this up as it can put people off when they dont know how to start. This will allow the project to get more use from the people that need it. Im very open for suggestions so please get in touch with any ideas! 
